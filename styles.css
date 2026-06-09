@@ -1,0 +1,178 @@
+/* general classes so that I don't need to type it for every other class*/
+a{
+    text-decoration:none;
+    color:inherit;
+}
+ul{
+    list-style: none;
+    padding:0;
+    margin:0;
+}
+.portrait {
+    height:200px;
+    width:auto;
+}
+
+/* buttons*/
+.btn{
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 400;
+    font-size:1rem;
+    cursor:pointer;
+    border:2px solid transparent;
+}
+.primary{
+    background-color: #66498F;
+    color:white
+}
+.outline{
+    background: transparent;
+    color:#66498F;
+    border-color:#66498F;
+}
+.outline:hover{
+    background:#66498F;
+    color:white;
+
+}
+.label{
+    display:inline-block;
+    padding:10px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight:600;
+    border: 1px solid white;
+
+
+}
+
+
+
+
+
+
+
+
+/* header*/
+header{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:#ffffff;
+    border-bottom: 3px solid #66498F;
+    /*box shadow?*/
+}
+.nav-container{
+    max-width:fit-content;
+    margin:0 auto;
+    padding: 0 2rem;
+    display:flex;
+    align-items: center;
+    justify-content:space-between;
+    height:70px;
+}
+.nav-logo{
+    font-size:2rem;
+    color:#66498F;
+    text-decoration:none;
+}
+.nav-logo span{
+    color:black
+}
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:2rem;
+}
+.nav-links{
+    font-size:0.9rem;
+    font-weight:300;
+    color:#6b7280;
+    border-bottom:2px solid transparent;/*make the underline invisible, unless being hovered on 
+    or actve*/
+    transition:(all 0.3s ease);
+}
+.nav-links a:hover,.nav-links a.active{
+    color:#66498F;
+    border-bottom: #66498F;
+
+}
+
+.sec1{
+    display:flex;
+    align-items:center;
+    padding:4rem 2rem;
+}
+.sec1-container{
+    max-width:1100px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:4rem;
+    align-items:center;
+}
+.Greeting{
+    font-size:1rem;
+    color:#66498F;
+    font-weight:400;
+    letter-spacing:0.1em;
+    margin-bottom:0.75rem;
+}
+.name{
+    font-size:1000;
+    font-weight:600;
+    color:#1a1a2e;
+    border-radius:2px;
+    margin-top:0.5rem;
+}
+.role{
+    font-size:1.1rem;
+    color:#6b7280;
+    margin-bottom:2rem;
+    line-height:1.8;
+}
+.role strong{
+    color:#1a1a2e;
+
+}
+.buttons{
+    display:flex;
+    gap:4rem;
+}
+.sec1-visual{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.portrait{
+    width:500px;
+    height:auto;
+    border-radius:50%;
+    border: 6px solid white;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+
+}
+/*skills*/
+.skills{
+    background:#66498F;
+    padding:2rem;
+}
+
+.skills-items{
+    max-width: 1100px;
+    margin:0 auto;
+    display:flex;
+    justify-content: center;
+    gap:1rem;
+}
+.skills-items label{
+    background: #2f59935e;
+    color:white;
+    border:1px solid #2f59935e;
+    font-size:0.8rem;
+    padding:4px 12px;
+}
